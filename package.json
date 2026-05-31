@@ -1,0 +1,17 @@
+{
+  "name": "cli-anything-magnific-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Node-side MCP CLI dependency for the Magnific CLI-Anything harness.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/workcr/magnific-cli-anything.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@apify/mcpc": "^0.3.0"
+  },
+  "scripts": {
+    "mcpc": "mcpc"
+  }
+}

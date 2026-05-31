@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+if [[ -x "$ROOT/.venv/bin/cli-anything-magnific" ]]; then
+  exec "$ROOT/.venv/bin/cli-anything-magnific" "$@"
+fi
+
+exec cli-anything-magnific "$@"

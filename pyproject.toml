@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-anything-magnific"
+version = "0.1.0"
+description = "CLI-Anything style agent harness for the Magnific remote MCP server."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+  "click>=8.1",
+]
+authors = [
+  { name = "Local agent harness" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Multimedia :: Graphics",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://github.com/workcr/magnific-cli-anything"
+Repository = "https://github.com/workcr/magnific-cli-anything"
+Issues = "https://github.com/workcr/magnific-cli-anything/issues"
+
+[project.scripts]
+cli-anything-magnific = "magnific_cli_anything.cli:_entry"
+magnific = "magnific_cli_anything.cli:_entry"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
