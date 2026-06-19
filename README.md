@@ -78,3 +78,11 @@ For best token savings, avoid calling `tools --json`, `image models --json`, or 
 ## Security
 
 Do not commit `~/.mcpc`, shell history, browser cookies, OAuth callback URLs, or generated local virtual environments. OAuth tokens and client credentials are managed by `mcpc` outside this repository.
+
+## CLI-Hub / registry
+
+This is a standalone CLI-Anything harness. To list it on the
+[CLI-Hub](https://hkuds.github.io/CLI-Anything/hub/), a registry entry was
+submitted to [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) via a
+registry-only PR — see [`hkuds-registry-entry.json`](./hkuds-registry-entry.json)
+and their [CONTRIBUTING.md](https://github.com/HKUDS/CLI-Anything/blob/main/CONTRIBUTING.md).
